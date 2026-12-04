@@ -2,7 +2,7 @@
 
 **Know what changed. Keep your evidence.** PassageProof helps workers check which employment document revision an issuer authorized and review evidence of changed terms. This is a fictional testnet prototype, not a legal or official identity service.
 
-- [2:43 demo video](demo/PassageProof-demo.mp4) · [Captions](demo/PassageProof-en.vtt) · [Judge presentation](docs/PassageProof-judge-deck.pdf)
+- [2:03 demo video](demo/PassageProof-demo.mp4) · [Watch on YouTube](https://youtu.be/JrgMq8KZJm4) · [English narration transcript](demo/PassageProof-en.txt) · [Judge presentation](docs/PassageProof-judge-deck.pdf)
 - [Judge walkthrough](docs/COMPETITION.md)
 - [Cardano Preprod lifecycle proof](evidence/p3.2/preprod-fictional-lifecycle-proof.json) · [Key rotation proof](evidence/p3.2/preprod-epoch1-rotation-proof.json) · [Suspension/resume proof](evidence/p3.2/preprod-suspend-resume-proof.json)
 - [AI evaluation](evidence/p4/evaluation-r5.json) · [Viewer technical review](evidence/p5/README.md)

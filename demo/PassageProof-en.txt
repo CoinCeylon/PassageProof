@@ -1,0 +1,13 @@
+Imagine accepting a job overseas. You sign a contract for twelve hundred dollars a month. Then a new version arrives. Nine hundred. Which version can you trust? And how do you show what changed?
+
+Meet PassageProof. Built by Team Lunafy at the University of Kelaniya, it helps workers and their advocates check document history and understand changed terms, without publishing the private document.
+
+Here's how it works. In our fictional example, we compare two employment contracts. PassageProof extracts the relevant clauses and points straight to the salary change. A local AI model helps turn that evidence into a useful question for a counselor. The worker gets something concrete to discuss, instead of a vague warning.
+
+But reading a change isn't enough. We also need to know whether the file matches an authorized revision. PassageProof checks a private commitment against Cardano's test network. The PDF and its private opening stay local. In this recorded browser demonstration, the original file matches. Change just one byte, and it no longer matches.
+
+Why a blockchain? Because an issuer's website alone shouldn't control the history. In a separate real Cardano Preprod run, we issued a document, revised it, and revoked it. We also verified signing-key rotation, suspension and resume. The historical signatures remained valid, but a revoked document was no longer authorized. Anyone can inspect the public evidence in our repository.
+
+This is a testnet prototype, not a legal judgment or an employer identity check. Our next step would be a pilot with recruitment counselors and worker-support organizations, to see whether people can understand the changes and verify current status without coaching.
+
+A contract can change someone's future. They deserve to know what changed in the contract. PassageProof. Keep the document private. Make the history verifiable. Thank you.
