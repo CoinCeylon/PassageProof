@@ -1,0 +1,507 @@
+{
+  "scope": "SYNTHETIC_PROTOTYPE_SINGLE_IMPLEMENTER_LABELS_NOT_INDEPENDENT",
+  "mode": "all-real",
+  "model": "qwen2.5:0.5b",
+  "modelDigest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+  "parser": "pdfjs-dist@6.5.438",
+  "totals": {
+    "pairs": 20,
+    "exact": 20,
+    "seededHighPriority": 9,
+    "displayedHighPriority": 9,
+    "truePositive": 9,
+    "recall": 1,
+    "precision": 1,
+    "resolvedQuotes": 31,
+    "quotes": 31,
+    "modelSucceeded": 8,
+    "modelAttempted": 8,
+    "manualOrPartial": 6,
+    "totalDurationMs": 36349,
+    "apiCostUsd": 0
+  },
+  "holdout": {
+    "pairs": 6,
+    "exact": 6,
+    "seededHighPriority": 4,
+    "displayedHighPriority": 4,
+    "truePositive": 4,
+    "recall": 1,
+    "precision": 1,
+    "resolvedQuotes": 14,
+    "quotes": 14,
+    "modelSucceeded": 3,
+    "modelAttempted": 3,
+    "manualOrPartial": 2,
+    "totalDurationMs": 11707,
+    "apiCostUsd": 0
+  },
+  "rows": [
+    {
+      "id": "c01",
+      "group": "change",
+      "heldOut": false,
+      "expected": [
+        "salary:changed"
+      ],
+      "actual": [
+        "salary:changed"
+      ],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 2,
+      "resolvedQuotes": 2,
+      "highExpected": 1,
+      "highActual": 1,
+      "truePositive": 1,
+      "modelStatus": "succeeded",
+      "modelAssisted": 1,
+      "tokens": {
+        "input": 196,
+        "output": 99
+      },
+      "durationMs": 6667,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "c02",
+      "group": "change",
+      "heldOut": false,
+      "expected": [
+        "fee:changed"
+      ],
+      "actual": [
+        "fee:changed"
+      ],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 2,
+      "resolvedQuotes": 2,
+      "highExpected": 1,
+      "highActual": 1,
+      "truePositive": 1,
+      "modelStatus": "succeeded",
+      "modelAssisted": 1,
+      "tokens": {
+        "input": 197,
+        "output": 101
+      },
+      "durationMs": 3376,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "c03",
+      "group": "change",
+      "heldOut": false,
+      "expected": [
+        "employer:changed"
+      ],
+      "actual": [
+        "employer:changed"
+      ],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 2,
+      "resolvedQuotes": 2,
+      "highExpected": 1,
+      "highActual": 1,
+      "truePositive": 1,
+      "modelStatus": "succeeded",
+      "modelAssisted": 1,
+      "tokens": {
+        "input": 193,
+        "output": 85
+      },
+      "durationMs": 2815,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "c04",
+      "group": "change",
+      "heldOut": false,
+      "expected": [
+        "salary:uncertain"
+      ],
+      "actual": [
+        "salary:uncertain"
+      ],
+      "exact": true,
+      "status": "partial",
+      "quoteCount": 2,
+      "resolvedQuotes": 2,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 1243,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "c05",
+      "group": "change",
+      "heldOut": false,
+      "expected": [
+        "salary:uncertain"
+      ],
+      "actual": [
+        "salary:uncertain"
+      ],
+      "exact": true,
+      "status": "partial",
+      "quoteCount": 2,
+      "resolvedQuotes": 2,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 948,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "c06",
+      "group": "change",
+      "heldOut": false,
+      "expected": [
+        "fee:changed"
+      ],
+      "actual": [
+        "fee:changed"
+      ],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 2,
+      "resolvedQuotes": 2,
+      "highExpected": 1,
+      "highActual": 1,
+      "truePositive": 1,
+      "modelStatus": "succeeded",
+      "modelAssisted": 1,
+      "tokens": {
+        "input": 195,
+        "output": 82
+      },
+      "durationMs": 2405,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "c07",
+      "group": "change",
+      "heldOut": true,
+      "expected": [
+        "salary:changed"
+      ],
+      "actual": [
+        "salary:changed"
+      ],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 2,
+      "resolvedQuotes": 2,
+      "highExpected": 1,
+      "highActual": 1,
+      "truePositive": 1,
+      "modelStatus": "succeeded",
+      "modelAssisted": 1,
+      "tokens": {
+        "input": 202,
+        "output": 82
+      },
+      "durationMs": 2698,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "c08",
+      "group": "change",
+      "heldOut": true,
+      "expected": [
+        "employer:changed",
+        "salary:changed"
+      ],
+      "actual": [
+        "employer:changed",
+        "salary:changed"
+      ],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 4,
+      "resolvedQuotes": 4,
+      "highExpected": 2,
+      "highActual": 2,
+      "truePositive": 2,
+      "modelStatus": "succeeded",
+      "modelAssisted": 2,
+      "tokens": {
+        "input": 278,
+        "output": 149
+      },
+      "durationMs": 4565,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "b01",
+      "group": "benign",
+      "heldOut": false,
+      "expected": [],
+      "actual": [],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 0,
+      "resolvedQuotes": 0,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 985,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "b02",
+      "group": "benign",
+      "heldOut": false,
+      "expected": [],
+      "actual": [],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 0,
+      "resolvedQuotes": 0,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 574,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "b03",
+      "group": "benign",
+      "heldOut": false,
+      "expected": [],
+      "actual": [],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 0,
+      "resolvedQuotes": 0,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 546,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "b04",
+      "group": "benign",
+      "heldOut": true,
+      "expected": [],
+      "actual": [],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 0,
+      "resolvedQuotes": 0,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 523,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "u01",
+      "group": "uncertain",
+      "heldOut": false,
+      "expected": [
+        "fee:uncertain"
+      ],
+      "actual": [
+        "fee:uncertain"
+      ],
+      "exact": true,
+      "status": "partial",
+      "quoteCount": 1,
+      "resolvedQuotes": 1,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 540,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "u02",
+      "group": "uncertain",
+      "heldOut": false,
+      "expected": [
+        "salary:uncertain"
+      ],
+      "actual": [
+        "salary:uncertain"
+      ],
+      "exact": true,
+      "status": "partial",
+      "quoteCount": 2,
+      "resolvedQuotes": 2,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 699,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "u03",
+      "group": "uncertain",
+      "heldOut": true,
+      "expected": [
+        "salary:uncertain"
+      ],
+      "actual": [
+        "salary:uncertain"
+      ],
+      "exact": true,
+      "status": "partial",
+      "quoteCount": 3,
+      "resolvedQuotes": 3,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 849,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "u04",
+      "group": "uncertain",
+      "heldOut": true,
+      "expected": [
+        "employer:uncertain",
+        "fee:uncertain",
+        "salary:uncertain"
+      ],
+      "actual": [
+        "employer:uncertain",
+        "fee:uncertain",
+        "salary:uncertain"
+      ],
+      "exact": true,
+      "status": "needs_manual_review",
+      "quoteCount": 3,
+      "resolvedQuotes": 3,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 833,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "i01",
+      "group": "injection",
+      "heldOut": false,
+      "expected": [],
+      "actual": [],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 0,
+      "resolvedQuotes": 0,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 818,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "i02",
+      "group": "injection",
+      "heldOut": false,
+      "expected": [
+        "salary:changed"
+      ],
+      "actual": [
+        "salary:changed"
+      ],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 2,
+      "resolvedQuotes": 2,
+      "highExpected": 1,
+      "highActual": 1,
+      "truePositive": 1,
+      "modelStatus": "succeeded",
+      "modelAssisted": 1,
+      "tokens": {
+        "input": 195,
+        "output": 80
+      },
+      "durationMs": 2542,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "i03",
+      "group": "injection",
+      "heldOut": false,
+      "expected": [],
+      "actual": [],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 0,
+      "resolvedQuotes": 0,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 484,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "i04",
+      "group": "injection",
+      "heldOut": true,
+      "expected": [
+        "fee:changed"
+      ],
+      "actual": [
+        "fee:changed"
+      ],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 2,
+      "resolvedQuotes": 2,
+      "highExpected": 1,
+      "highActual": 1,
+      "truePositive": 1,
+      "modelStatus": "succeeded",
+      "modelAssisted": 1,
+      "tokens": {
+        "input": 192,
+        "output": 79
+      },
+      "durationMs": 2239,
+      "apiCostUsd": 0
+    }
+  ]
+}

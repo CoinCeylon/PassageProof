@@ -1,0 +1,43 @@
+{
+  "scope": "Cardano Preprod fictional document demo; sanitized receipt summary",
+  "networkMagic": 1,
+  "documentFlow": "Issue USD 1200; revise USD 900; revoke both historical versions through governance, retaining valid historical signatures.",
+  "milestones": [
+    {
+      "step": "registry-bootstrap",
+      "transactionId": "ba9e3b52baff4d7b0ecf7ba9d0c967e50b6f7912c73d1eefc6eac219130a59bb",
+      "observedConfirmations": 3,
+      "blockHeight": 5482326,
+      "verifiedAt": "2026-12-02T18:18:17.446Z"
+    },
+    {
+      "step": "issue",
+      "transactionId": "465d6a8c8b180e94d777a3c3939a5fea5332a40254d0ce551bf7f579debb9353",
+      "observedConfirmations": 3,
+      "blockHeight": 5482372,
+      "verifiedAt": "2026-12-02T18:32:31.518Z"
+    },
+    {
+      "step": "revise",
+      "transactionId": "4218e335348b59e0434da1a0b40fdc6ecf1c2b4c136c65c41b00a32aa520b27d",
+      "observedConfirmations": 3,
+      "blockHeight": 5482392,
+      "verifiedAt": "2026-12-02T18:41:38.312Z",
+      "providerSetTagsDropped": true
+    },
+    {
+      "step": "revoke",
+      "transactionId": "049ad254660456ec734055124769345690c735da486bdefd4f20efee7a470c45",
+      "observedConfirmations": 6,
+      "blockHeight": 5482398,
+      "verifiedAt": "2026-12-02T18:44:28.121Z",
+      "providerSetTagsDropped": false
+    }
+  ],
+  "notClaimed": [
+    "Mainnet deployment",
+    "Official identity verification",
+    "Live key rotation or compromise flow",
+    "Final UniHack submission"
+  ]
+}

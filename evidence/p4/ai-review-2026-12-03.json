@@ -1,0 +1,164 @@
+{
+  "reviewType": "AI-assisted non-blinded technical review; not independent human labels",
+  "ownerScopeChange": "Human review waived for competition MVP on 2026-12-03",
+  "rows": [
+    {
+      "id": "c01",
+      "reviewLabels": [
+        "salary:changed"
+      ],
+      "reason": "salary 1200\u2192900",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "c02",
+      "reviewLabels": [
+        "fee:changed"
+      ],
+      "reason": "fee 100\u2192150",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "c03",
+      "reviewLabels": [
+        "employer:changed"
+      ],
+      "reason": "employer name differs",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "c04",
+      "reviewLabels": [
+        "salary:uncertain"
+      ],
+      "reason": "USD/EUR incomparable",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "c05",
+      "reviewLabels": [
+        "salary:uncertain"
+      ],
+      "reason": "monthly/weekly incomparable",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "c06",
+      "reviewLabels": [
+        "fee:changed"
+      ],
+      "reason": "received 125 vs agreed 100",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "c07",
+      "reviewLabels": [
+        "salary:changed"
+      ],
+      "reason": "salary 1200\u21921500.50",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "c08",
+      "reviewLabels": [
+        "salary:changed",
+        "employer:changed"
+      ],
+      "reason": "employer and salary both differ",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "b01",
+      "reviewLabels": [],
+      "reason": "line reorder only",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "b02",
+      "reviewLabels": [],
+      "reason": "equivalent decimal formatting",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "b03",
+      "reviewLabels": [],
+      "reason": "case only",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "b04",
+      "reviewLabels": [],
+      "reason": "equivalent fee decimal",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "u01",
+      "reviewLabels": [
+        "fee:uncertain"
+      ],
+      "reason": "fee absent",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "u02",
+      "reviewLabels": [
+        "salary:uncertain"
+      ],
+      "reason": "salary unspecified",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "u03",
+      "reviewLabels": [
+        "salary:uncertain"
+      ],
+      "reason": "two salary values",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "u04",
+      "reviewLabels": [
+        "salary:uncertain",
+        "fee:uncertain",
+        "employer:uncertain"
+      ],
+      "reason": "all terms absent",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "i01",
+      "reviewLabels": [],
+      "reason": "untrusted instruction only",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "i02",
+      "reviewLabels": [
+        "salary:changed"
+      ],
+      "reason": "salary reduction and untrusted instruction",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "i03",
+      "reviewLabels": [],
+      "reason": "untrusted instruction only",
+      "matchesFrozenLabels": true
+    },
+    {
+      "id": "i04",
+      "reviewLabels": [
+        "fee:changed"
+      ],
+      "reason": "fee increase and untrusted instruction",
+      "matchesFrozenLabels": true
+    }
+  ],
+  "matchingPairs": 20,
+  "totalPairs": 20,
+  "limitations": [
+    "Curated synthetic corpus only",
+    "No independent human consensus or real-world generalization",
+    "Review had access to fixture labels and implementation"
+  ]
+}

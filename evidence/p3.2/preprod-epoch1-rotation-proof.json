@@ -1,0 +1,16 @@
+{
+  "scope": "PUBLIC_FIELDS_ONLY_CARDANO_PREPROD_ROTATION_EVIDENCE",
+  "txId": "e0038a371337583420920c219d617cc52bc71613e8aecc9d41312da76b48520d",
+  "blockHeight": 5482440,
+  "observedConfirmations": 8,
+  "previousEpoch": 0,
+  "activeEpoch": 1,
+  "registryStatus": "active",
+  "historicalRevokedDocumentSignatureValid": true,
+  "localTests": {
+    "node": 242,
+    "aiken": 219
+  },
+  "liveScope": "Registry bootstrap, fictional issue/revision/revocation, active key rotation",
+  "localOnly": "Suspension, compromise, resume, and retired-key rejection scenarios"
+}

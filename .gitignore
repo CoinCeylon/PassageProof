@@ -1,0 +1,38 @@
+node_modules/
+.toolchains/
+dist/
+build/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.skey
+*.p12
+*.pfx
+*.seed
+*.mnemonic
+*.bundle.json
+*.sqlite*
+.private/
+secrets/
+wallets/
+*.pdf
+*.opening
+*.verification-bundle
+
+# Rebuildable compiler output; local evidence is generated separately.
+/contracts/cardano/plutus.json
+
+# Private local configuration and unsigned review outputs.
+__pycache__/
+*.bootstrap-review.json
+*.preprod-config.json
+
+# Static viewer build output
+/apps/viewer/.next/
+/apps/viewer/out/
+
+/contracts/midnight/generated/

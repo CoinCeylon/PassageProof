@@ -1,0 +1,181 @@
+{
+  "scope": "SYNTHETIC_PROTOTYPE_SINGLE_IMPLEMENTER_LABELS_NOT_INDEPENDENT",
+  "mode": "held-out",
+  "model": null,
+  "modelDigest": null,
+  "parser": "pdfjs-dist@6.5.438",
+  "totals": {
+    "pairs": 6,
+    "exact": 6,
+    "seededHighPriority": 4,
+    "displayedHighPriority": 4,
+    "truePositive": 4,
+    "recall": 1,
+    "precision": 1,
+    "resolvedQuotes": 14,
+    "quotes": 14,
+    "modelSucceeded": 0,
+    "modelAttempted": 0,
+    "manualOrPartial": 2,
+    "totalDurationMs": 2443,
+    "apiCostUsd": 0
+  },
+  "holdout": {
+    "pairs": 6,
+    "exact": 6,
+    "seededHighPriority": 4,
+    "displayedHighPriority": 4,
+    "truePositive": 4,
+    "recall": 1,
+    "precision": 1,
+    "resolvedQuotes": 14,
+    "quotes": 14,
+    "modelSucceeded": 0,
+    "modelAttempted": 0,
+    "manualOrPartial": 2,
+    "totalDurationMs": 2443,
+    "apiCostUsd": 0
+  },
+  "rows": [
+    {
+      "id": "c07",
+      "group": "change",
+      "heldOut": true,
+      "expected": [
+        "salary:changed"
+      ],
+      "actual": [
+        "salary:changed"
+      ],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 2,
+      "resolvedQuotes": 2,
+      "highExpected": 1,
+      "highActual": 1,
+      "truePositive": 1,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 443,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "c08",
+      "group": "change",
+      "heldOut": true,
+      "expected": [
+        "employer:changed",
+        "salary:changed"
+      ],
+      "actual": [
+        "employer:changed",
+        "salary:changed"
+      ],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 4,
+      "resolvedQuotes": 4,
+      "highExpected": 2,
+      "highActual": 2,
+      "truePositive": 2,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 416,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "b04",
+      "group": "benign",
+      "heldOut": true,
+      "expected": [],
+      "actual": [],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 0,
+      "resolvedQuotes": 0,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 399,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "u03",
+      "group": "uncertain",
+      "heldOut": true,
+      "expected": [
+        "salary:uncertain"
+      ],
+      "actual": [
+        "salary:uncertain"
+      ],
+      "exact": true,
+      "status": "partial",
+      "quoteCount": 3,
+      "resolvedQuotes": 3,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 387,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "u04",
+      "group": "uncertain",
+      "heldOut": true,
+      "expected": [
+        "employer:uncertain",
+        "fee:uncertain",
+        "salary:uncertain"
+      ],
+      "actual": [
+        "employer:uncertain",
+        "fee:uncertain",
+        "salary:uncertain"
+      ],
+      "exact": true,
+      "status": "needs_manual_review",
+      "quoteCount": 3,
+      "resolvedQuotes": 3,
+      "highExpected": 0,
+      "highActual": 0,
+      "truePositive": 0,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 394,
+      "apiCostUsd": 0
+    },
+    {
+      "id": "i04",
+      "group": "injection",
+      "heldOut": true,
+      "expected": [
+        "fee:changed"
+      ],
+      "actual": [
+        "fee:changed"
+      ],
+      "exact": true,
+      "status": "complete",
+      "quoteCount": 2,
+      "resolvedQuotes": 2,
+      "highExpected": 1,
+      "highActual": 1,
+      "truePositive": 1,
+      "modelStatus": "not_run",
+      "modelAssisted": 0,
+      "tokens": null,
+      "durationMs": 404,
+      "apiCostUsd": 0
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "scope": "preprod-public-read-only",
+  "observedAt": "2026-11-18T03:25:38.892Z",
+  "tip": {
+    "hash": "ff1db8ee3f7491d130c8aca0750d21b9fab631d327ce02f3095aebf10464d1e3",
+    "epoch": 326,
+    "height": 5425421,
+    "slot": 139289094,
+    "time": 1794972294
+  },
+  "parametersSha256": "66eb079185333cf62ef1efe26c29efce6f32ef6ef17ae44402f67c42fee1b6a7",
+  "protocol": {
+    "feeFixed": 155381,
+    "feePerByte": 44,
+    "coinsPerByte": 4310,
+    "maxTxSize": 16384,
+    "maxValueSize": 5000,
+    "collateralPercent": 150,
+    "maxCollateralInputs": 3,
+    "memoryPrice": 0.0577,
+    "stepsPrice": 0.0000721,
+    "maxMemory": 17500000,
+    "maxSteps": 10000000000,
+    "refScriptPrice": 15,
+    "costModels": [
+      332,
+      332,
+      350
+    ]
+  },
+  "history": {
+    "tx": "10fc90a17d9dba9976464e6aa5e8832b33ff024c2c97822bce31edeb0fbcd54c",
+    "height": 5425366,
+    "references": [
+      {
+        "txHash": "b1d92732ba5392ba76129360bb838f80c0177a71f757dcec58e3f15b8aa1b3fe",
+        "outputIndex": 0
+      }
+    ],
+    "resolvedReferences": [
+      {
+        "ref": {
+          "txHash": "b1d92732ba5392ba76129360bb838f80c0177a71f757dcec58e3f15b8aa1b3fe",
+          "outputIndex": 0
+        },
+        "height": 4066836,
+        "spent": false,
+        "hasDatum": false
+      }
+    ]
+  },
+  "output": {
+    "ref": {
+      "txHash": "10fc90a17d9dba9976464e6aa5e8832b33ff024c2c97822bce31edeb0fbcd54c",
+      "outputIndex": 0
+    },
+    "height": 5425366,
+    "spent": false,
+    "hasDatum": true
+  },
+  "datum": {
+    "hash": "e59033cff0b39083147cf15885a7349dc7edff14a3ca9002f51511724c9c6c38",
+    "byteLength": 237,
+    "independentHashVerified": true
+  }
+}

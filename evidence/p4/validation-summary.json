@@ -1,0 +1,36 @@
+{
+  "scope": "SYNTHETIC_ONLY_NOT_GENERAL_ACCURACY",
+  "implementationCommit": "4294344",
+  "fixtureFreezeCommit": "9d4be3d",
+  "nodeTests": 241,
+  "nodeFailures": 0,
+  "nodeSkipped": 0,
+  "priorAikenChecks": 219,
+  "pipelineIntegration": "pass",
+  "stagedSecretAlerts": 0,
+  "npmProductionAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "environment": {
+    "macOS": "27.0.1 (26A434)",
+    "node": "24.22.3",
+    "npm": "11.19.1",
+    "pdfjs": "6.5.438",
+    "ollama": "0.40.16",
+    "model": "qwen2.5:0.5b",
+    "modelDigest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67"
+  },
+  "secondReviewer": "pending; labels authored by single implementer",
+  "limitations": [
+    "Held-out pairs fixed before implementation but labels were visible to implementer; not blinded independent test",
+    "Model selects one of two predefined review questions per deterministic changed finding; not unconstrained extraction or interpretation",
+    "Simple explicit English text fields only, no OCR or arbitrary layouts",
+    "OS sandbox blocks tested unauthorized read/write/network; Node heap and timeout bounds are not a measured full native-memory or CPU quota",
+    "Report exports private excerpts and digests only on explicit operator action; no automatic persistent save"
+  ]
+}

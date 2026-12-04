@@ -1,0 +1,21 @@
+name: Verify PassageProof
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline-core:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci --ignore-scripts --no-fund
+      - run: npm test
+      - run: node --test tools/viewer/local.test.mjs
+      - run: node tools/analysis/test-pipeline.mjs
+      - run: npm run viewer:build

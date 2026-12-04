@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.434
+You accepted an overseas job at twelve hundred US dollars a month.
+
+00:00:04.434 --> 00:00:06.651
+The next contract says nine hundred.
+
+00:00:06.651 --> 00:00:10.715
+Which version was signed, and how can you show what changed?
+
+00:00:10.715 --> 00:00:11.823
+We're Team Lunafy.
+
+00:00:11.823 --> 00:00:16.257
+PassageProof gives workers a way to check the evidence without a wallet.
+
+00:00:16.257 --> 00:00:18.843
+Every document in this demo is fictional.
+
+00:00:19.263 --> 00:00:20.923
+Start with the terms.
+
+00:00:20.923 --> 00:00:26.317
+This recorded browser walkthrough compares two fictional contracts and highlights the changed salary.
+
+00:00:26.317 --> 00:00:30.051
+Deterministic extraction supplies the finding and the original quote.
+
+00:00:30.051 --> 00:00:34.614
+A bounded local model helps phrase a question for a counselor.
+
+00:00:34.614 --> 00:00:40.008
+It doesn't decide whether a contract is legal or prove an employer's identity.
+
+00:00:40.428 --> 00:00:42.312
+Now check the actual file.
+
+00:00:42.312 --> 00:00:48.341
+This earlier Phase Two browser session shows Cardano Preprod revision two and a matching local file.
+
+00:00:48.341 --> 00:00:52.110
+The browser uses the private opening to check the commitment.
+
+00:00:52.110 --> 00:00:56.632
+It doesn't send the PDF or the opening to the blockchain provider.
+
+00:00:56.632 --> 00:01:00.400
+A match ties these exact bytes to the recorded commitment.
+
+00:01:00.820 --> 00:01:03.454
+Change just one byte and the match fails.
+
+00:01:03.454 --> 00:01:09.711
+A transaction alone cannot tell you whether the PDF in your hand is the same one that was recorded.
+
+00:01:09.711 --> 00:01:13.333
+The mismatch is a reason to investigate, not proof of fraud.
+
+00:01:13.753 --> 00:01:20.096
+Revision one is still part of the verified history, but revision two superseded it in that recording.
+
+00:01:20.096 --> 00:01:29.796
+This is why we use a ledger: a verifier can check the ordered history and status independently, rather than taking an issuer's portal at its word.
+
+00:01:29.796 --> 00:01:31.662
+The private document stays off-chain.
+
+00:01:32.082 --> 00:01:35.044
+Now a separate Phase Three testnet run.
+
+00:01:35.044 --> 00:01:38.430
+These are recorded receipts, not a browser simulation.
+
+00:01:38.430 --> 00:01:46.048
+We issued the twelve hundred dollar version, revised it to nine hundred, then revoked the document through governance.
+
+00:01:46.048 --> 00:01:48.588
+We observed six confirmations for revocation.
+
+00:01:48.588 --> 00:01:54.090
+Both historical signatures remained valid, but neither version should be treated as current.
+
+00:01:54.510 --> 00:02:04.962
+We separately verified an active signing key rotation from epoch zero to epoch one on Cardano Preprod, with eight confirmations at verification.
+
+00:02:04.962 --> 00:02:08.287
+Previously revoked documents didn't become valid again.
+
+00:02:08.287 --> 00:02:12.088
+We subsequently confirmed suspension and resume on Preprod.
+
+00:02:12.088 --> 00:02:14.939
+Compromise recovery remains local testing only.
+
+00:02:14.939 --> 00:02:19.215
+These receipts are testnet evidence, not a production claim.
+
+00:02:19.635 --> 00:02:24.025
+We would start with recruitment counselors or worker support organizations.
+
+00:02:24.025 --> 00:02:30.611
+Workers check documents without a wallet; our hypothesis is that issuers cover the anchoring cost.
+
+00:02:30.611 --> 00:02:36.757
+We'd measure whether people can identify the changed term and current status without coaching.
+
+00:02:36.757 --> 00:02:42.904
+That's PassageProof: keep the file private, verify the history, and ask a better question.

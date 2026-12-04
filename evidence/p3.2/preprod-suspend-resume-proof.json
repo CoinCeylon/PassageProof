@@ -1,0 +1,31 @@
+{
+  "scope": "CARDANO_PREPROD_PUBLIC_FIELDS_ONLY",
+  "registryTest": "Epoch 1 temporarily suspended and then restored active; no key change or compromise marking.",
+  "stages": [
+    {
+      "action": "suspend",
+      "transactionId": "e7283772a667a46ec5129b3ee6344d08f06eb1f225749dbba67f070c23ee70ec",
+      "state": "suspended",
+      "confirmations": 9,
+      "blockHeight": 5482508,
+      "keyEpoch": 1
+    },
+    {
+      "action": "resume",
+      "transactionId": "2a274156eb823c26fd81e24d9ed8d27a185a17c3957ca6d68dde667db4d56669",
+      "state": "active",
+      "confirmations": 7,
+      "blockHeight": 5482518,
+      "keyEpoch": 1
+    }
+  ],
+  "limits": "No mainnet, registry-wide revocation, or live compromise marking. Local recovery tests are separate.",
+  "historicalReadback": {
+    "duringSuspension": "not checked by the saved registry-only receipt",
+    "afterResume": {
+      "result": "REVOKED",
+      "historicalSignatureValid": true,
+      "observedConfirmations": 7
+    }
+  }
+}

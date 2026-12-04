@@ -1,0 +1,35 @@
+{
+  "name": "passageproof",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.22.3",
+    "npm": "11.19.1"
+  },
+  "packageManager": "npm@11.19.1",
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "viewer:build": "next build apps/viewer",
+    "viewer:serve": "node tools/viewer/serve.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "playwright-core": "1.65.1",
+    "typescript": "7.0.2"
+  },
+  "dependencies": {
+    "@meshsdk/core-cst": "1.9.1",
+    "@meshsdk/transaction": "1.9.1",
+    "next": "16.4.6",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "overrides": {
+    "ip-address": "10.7.6"
+  }
+}
